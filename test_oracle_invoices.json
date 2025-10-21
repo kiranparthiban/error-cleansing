@@ -1,0 +1,34 @@
+[
+  {
+    "TransactionNumber": "INV-2025-001",
+    "TransactionDate": "2025-08-04",
+    "BillToCustomerNumber": "CUST01",
+    "InvoiceStatus": "Open",
+    "InvoiceCurrencyCode": "USD",
+    "InvoiceBalanceAmount": 1249.00,
+    "DueDate": "2025-09-03",
+    "Comments": "Net 30 payment terms",
+    "item_id": "ITEM001",
+    "description": "Laptop Computer",
+    "quantity": 2,
+    "unit_price": 599.00,
+    "line_total": 1198.00,
+    "tax_code": "STANDARD"
+  },
+  {
+    "TransactionNumber": "INV-2025-002",
+    "TransactionDate": "2025-08-05",
+    "BillToCustomerNumber": "CUST02",
+    "InvoiceStatus": "Paid",
+    "InvoiceCurrencyCode": "EUR",
+    "InvoiceBalanceAmount": 0.00,
+    "DueDate": "2025-09-04",
+    "Comments": "Payment received",
+    "item_id": "ITEM003",
+    "description": "Monitor 24 inch",
+    "quantity": 1,
+    "unit_price": 700.00,
+    "line_total": 700.00,
+    "tax_code": "VAT"
+  }
+]

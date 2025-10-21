@@ -1,0 +1,4 @@
+tranId,trandate,entity,status,currency,total,memo
+SO1001,2025-08-04,CUST01,Pending Fulfillment,USD,1249.00,Rush order for Q4
+SO1002,2025-08-04,CUST02,Pending Approval,USD,850.50,Standard delivery
+SO1003,2025-08-05,CUST01,Fulfilled,EUR,2100.00,International shipment

@@ -1,0 +1,9 @@
+tranId,trandate,entity,status,currency,total,memo,itemList.item,itemList.description,itemList.quantity,itemList.rate,itemList.amount,itemList.taxCode
+1001,08/04/2025,CUST1,,usd,1249.00,Rush,ITEM1,Laptop Computer with Extended Warranty and Premium Support Package,2,599.00,1198.00,TAXABLE
+SO1002,,CUSTOMER02,Pending Approval,US Dollar,,Standard delivery for corporate client with special handling requirements and expedited processing,ITEM002,Mouse,5,25.00,125.00,TAXABLE
+SO-1003,04-08-2025,CUST01,Fulfilled,EUR,2100.00,Int,ITEM003456789012,Monitor 24 inch Professional Grade Display,3,,2100.00,EXEMPT
+SO1,2025/08/06,,USD,450.75,Urgent delivery with same day processing and priority handling for VIP customer account,ITEM4,Key,,89.25,356.25,TAXABLE
+SO1002,,CUSTOMER02,Pending Approval,US Dollar,,Standard delivery for corporate client with special handling requirements and expedited processing,ITEM002,Mouse,5,25.00,125.00,TAXABLE
+SO1005,Aug 7 2025,C3,Cancelled,gbp,1200.00,,ITEM005,Webcam HD Professional Broadcasting Quality,4,240.00,960.00,EXEMPT
+SO1006,2025-08-04,CUST01,Pending Fulfillment,USD,1249.00,Rush order for Q4 delivery,ITEM001,Laptop Computer,2,599.00,1198.00,TAXABLE
+SO1007,2025-08-08,CUST04,Processing,USD,750.25,Priority handling,ITEM006,External Drive,1,750.25,750.25,TAXABLE

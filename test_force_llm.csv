@@ -1,0 +1,4 @@
+order_number,order_created,client_name,order_status,payment_currency,total_value,special_notes
+ORD001,2025-08-04,CUSTOMER_A,Processing,USD,1500.00,Urgent delivery required
+ORD002,2025-08-05,CUSTOMER_B,Shipped,EUR,2200.50,Standard shipping
+ORD003,2025-08-06,CUSTOMER_C,Pending,GBP,850.75,Customer requested delay

@@ -1,0 +1,6 @@
+tranId,trandate,entity,status,currency,total,memo,itemList.item,itemList.description,itemList.quantity,itemList.rate,itemList.amount,itemList.taxCode
+SO1001,2025-08-04,CUST01,,USD,1249.00,Rush order for Q4,ITEM001,Laptop Computer,2,599.00,1198.00,TAXABLE
+SO1002,,CUST02,Pending Approval,USD,850.50,Standard delivery,ITEM002,Wireless Mouse,5,25.00,125.00,TAXABLE
+SO1003,2025-08-05,CUST01,Fulfilled,EUR,,International shipment,ITEM003,Monitor 24 inch,3,700.00,2100.00,EXEMPT
+SO1004,2025-08-06,,Pending Fulfillment,USD,450.75,Urgent delivery,ITEM004,Keyboard Mechanical,,89.25,356.25,TAXABLE
+SO1005,2025-08-07,CUST03,Cancelled,GBP,1200.00,,ITEM005,Webcam HD,4,,960.00,EXEMPT
